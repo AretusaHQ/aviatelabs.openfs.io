@@ -3,17 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Keystone — Technology &amp; AI Consultancy</title>
-<meta name="description" content="Keystone gives Sri Lankan founders and business owners fractional CTO leadership, technology consultation, AI strategy, and process engineering.">
+<title>Keystone by Aviate Labs — Technology &amp; AI Consultancy</title>
+<meta name="description" content="Keystone, Aviate Labs' CTO-as-a-Service practice, gives Sri Lankan founders and business owners fractional CTO leadership, technology consultation, AI strategy, and process engineering.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Keystone by Aviate Labs">
-<meta property="og:title" content="Keystone — Technology &amp; AI Consultancy">
-<meta property="og:description" content="Fractional CTO leadership, technology consultation, AI strategy, and process engineering for Sri Lankan founders and business owners.">
+<meta property="og:title" content="Keystone by Aviate Labs — Technology &amp; AI Consultancy">
+<meta property="og:description" content="Aviate Labs' CTO-as-a-Service practice: fractional CTO leadership, technology consultation, AI strategy, and process engineering for Sri Lankan founders and business owners.">
 <meta property="og:url" content="https://aviatelabs.openfs.io/">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Keystone — Technology &amp; AI Consultancy">
-<meta name="twitter:description" content="Fractional CTO leadership, technology consultation, AI strategy, and process engineering for Sri Lankan founders and business owners.">
+<meta name="twitter:title" content="Keystone by Aviate Labs — Technology &amp; AI Consultancy">
+<meta name="twitter:description" content="Aviate Labs' CTO-as-a-Service practice: fractional CTO leadership, technology consultation, AI strategy, and process engineering for Sri Lankan founders and business owners.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Sora:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -342,20 +342,29 @@
   @media (max-width: 980px){
     .wrap{
       flex-direction: column-reverse;
-      padding: 40px 28px 150px;
+      min-height: auto;
+      padding: 40px 28px 48px;
       gap: 36px;
       text-align: left;
     }
     .content{ flex-basis: auto; }
     h1{ max-width: none; font-size: clamp(2.1rem, 8vw, 2.8rem); }
     .diagram-col svg{ max-width: 380px; }
-    footer{ padding: 16px 24px; flex-direction: column; align-items: flex-start; gap: 8px; }
+    footer{
+      position: static;
+      background: none;
+      padding: 20px 28px 32px;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+    }
   }
 
   @media (max-width: 460px){
-    .wrap{ padding: 32px 20px 150px; }
+    .wrap{ padding: 32px 20px 40px; }
     .cta{ width: 100%; justify-content: center; }
     .cta-block{ width: 100%; }
+    footer{ padding: 16px 20px 28px; }
   }
 
 </style>
